@@ -1,0 +1,36 @@
+{
+    "camera": {
+        "stream_url": "http://192.168.4.1/stream",
+        "retry_interval": 5,
+        "max_retries": 10
+    },
+    "detection": {
+        "model_name": "yolov8n.pt",
+        "confidence_threshold": 0.5,
+        "iou_threshold": 0.45,
+        "target_classes": null,
+        "frame_skip": 1
+    },
+    "display": {
+        "window_size": [
+            1280,
+            720
+        ],
+        "show_fps": true,
+        "show_stats": true,
+        "target_frame_size": [
+            640,
+            480
+        ]
+    },
+    "server": {
+        "host": "0.0.0.0",
+        "port": 5000,
+        "enable_web_stream": true
+    },
+    "recording": {
+        "output_dir": "recordings",
+        "fps": 30,
+        "codec": "mp4v"
+    }
+}
